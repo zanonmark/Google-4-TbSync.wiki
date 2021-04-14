@@ -12,7 +12,7 @@ As Google forbids open source projects to include such credentials (because they
 3. In the _Credentials_ page, create a OAuth Client ID with:
    * _Application type_: Desktop app;
    * _Name_: whatever you want.
-4. Write down the Client ID and Client Secret properties displayed on screen (and keep them safe!).
+4. Write down the Client ID and Client Secret properties displayed on screen (and **keep them safe!**).
 5. In the _OAuth consent screen_ page, create a new consent screen with:
    * _User type_: external;
    * _App name_: whatever you want, but it would be appropriate to reuse the project name, e.g.: "YOURNAME-Google-4-TbSync";
