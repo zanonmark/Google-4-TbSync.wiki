@@ -6,20 +6,20 @@ As Google forbids open source projects to include such credentials (because they
 
 ### Basic steps ###
 
-* Login to [Google API Console](https://console.developers.google.com).
-* Create a new project with:
-  * _Project name_: whatever you want, e.g.: "YOURNAME-Google-4-TbSync".
-* In the _Credentials_ page, create a OAuth Client ID with:
-  * _Application type_: Desktop app;
-  * _Name_: whatever you want.
-* Write down the Client ID and Client Secret properties displayed on screen (and keep them safe!).
-* In the _OAuth consent screen_ page, create a new consent screen with:
-  * _User type_: external;
-  * _App name_: whatever you want, but it would be appropriate to reuse the project name, e.g.: "YOURNAME-Google-4-TbSync";
-  * _User support email_: your email address;
-  * _Developer contact information_: your email address;
-  * scopes: "https://www.googleapis.com/auth/userinfo.profile", "https://www.googleapis.com/auth/userinfo.email" (which will be displayed in _Your non-sensitive scopes_) and "https://www.googleapis.com/auth/contacts" (which will be displayed in _Your sensitive scopes_);
-  * _Test users_: your email address (just to test that everything works fine) and all other email addresses you want to use this add-on.
-* In the _Library_ page, search for the _Google People API_ card and enable the corresponding API.
+1. Login to [Google API Console](https://console.developers.google.com).
+2. Create a new project with:
+   * _Project name_: whatever you want, e.g.: "YOURNAME-Google-4-TbSync".
+3. In the _Credentials_ page, create a OAuth Client ID with:
+   * _Application type_: Desktop app;
+   * _Name_: whatever you want.
+4. Write down the Client ID and Client Secret properties displayed on screen (and keep them safe!).
+5. In the _OAuth consent screen_ page, create a new consent screen with:
+   * _User type_: external;
+   * _App name_: whatever you want, but it would be appropriate to reuse the project name, e.g.: "YOURNAME-Google-4-TbSync";
+   * _User support email_: your email address;
+   * _Developer contact information_: your email address;
+   * scopes: "https://www.googleapis.com/auth/userinfo.profile", "https://www.googleapis.com/auth/userinfo.email" (which will be displayed in _Your non-sensitive scopes_) and "https://www.googleapis.com/auth/contacts" (which will be displayed in _Your sensitive scopes_);
+   * _Test users_: your email address (just to test that everything works fine) and all other email addresses you want to use this add-on.
+6. In the _Library_ page, search for the _Google People API_ card and enable the corresponding API.
 
 **Store those credentials properly!**
