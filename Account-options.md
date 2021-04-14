@@ -10,7 +10,8 @@ Please keep in mind that those contact groups:
 
 By default, an email-less contact in Thunderbird cannot be added to a mailing-list.
 
-In case you want to keep the original structure of your contact groups when doing a Google-to-Thunderbird synchronization, just enable this option and the corresponding field will be populated with a fake email address (@bug1522453.thunderbird.example.com), thus allowing the contact to be added to mailing-lists.
+In case you want to keep the original structure of your contact groups when doing a Google-to-Thunderbird synchronization, just enable this option and the corresponding _Email_ field will be populated with a fake email address (@bug1522453.thunderbird.example.com), thus allowing the contact to be added to mailing-lists.
+
 The fake email address will be discarded when doing the opposite (Thunderbird-to-Google) synchronization.
 
 ### "Read-only mode"
