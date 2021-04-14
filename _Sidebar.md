@@ -3,4 +3,4 @@ About the project
 
 Guides
 * [How to generate your own Google API Console project credentials](https://github.com/zanonmark/Google-4-TbSync/wiki/How-to-generate-your-own-Google-API-Console-project-credentials)
-* [The "Read-only mode" option](https://github.com/zanonmark/Google-4-TbSync/wiki/The-%22Read-only-mode%22-option)
+* [Account options](https://github.com/zanonmark/Google-4-TbSync/wiki/Account-options)
