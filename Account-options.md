@@ -1,4 +1,6 @@
-This add-on ships with the ability to also make a Thunderbird-to-Google synchronization. However, you'd better stick to the "Read-only mode" instead (i.e.: Google-to-Thunderbird synchronization only), and that's for a couple of reasons:
+### "Read-only mode"
+
+This add-on ships with the ability to also make a Thunderbird-to-Google synchronization. However, you'd better stick to the read-only mode instead (i.e.: Google-to-Thunderbird synchronization only), and that's for a couple of reasons:
 * the software is under heavy development and may still have bugs;
 * **the Google address book structure is far richer than the one in Thunderbird** (which, for example, only has room for 2 email addresses), and **using a bi-directional synchronization may lead to some data being lost or scrambled**.
 
