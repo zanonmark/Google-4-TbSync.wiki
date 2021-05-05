@@ -38,4 +38,4 @@ As Google forbids open source projects to include such credentials (because they
    ![](images/google-api-console-project-credentials-5.1.png)
    ![](images/google-api-console-project-credentials-5.2.png)
 
-**Store those credentials properly!**
+You're done. **Store those credentials properly!**
