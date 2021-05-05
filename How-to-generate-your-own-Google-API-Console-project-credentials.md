@@ -7,8 +7,10 @@ As Google forbids open source projects to include such credentials (because they
 ### Basic steps ###
 
 1. Login to [Google API Console](https://console.developers.google.com).
-2. Create a new project with:
+2. From the _Dashboard_ page, create a new project with:
    * _Project name_: whatever you want, e.g.: "YOURNAME-Google-4-TbSync".
+     ![](images/google-api-console-project-credentials-2.1.png)
+     ![](images/google-api-console-project-credentials-2.2.png)
 3. In the _Credentials_ page, create a OAuth Client ID with:
    * _Application type_: Desktop app;
    * _Name_: whatever you want.
