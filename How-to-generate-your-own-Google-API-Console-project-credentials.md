@@ -6,6 +6,8 @@ As Google forbids open source projects to include such credentials (because they
 
 ### Basic steps ###
 
+The following steps and screenshots are valid as of May 5th 2001.
+
 1. Login to [Google API Console](https://console.developers.google.com).
 2. In the _Dashboard_ page, create a new project with:
    * _Project name_: whatever you want, e.g.: "YOURNAME-Google-4-TbSync".
