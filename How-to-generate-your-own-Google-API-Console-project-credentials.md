@@ -26,7 +26,7 @@ As Google forbids open source projects to include such credentials (because they
      ![](images/google-api-console-project-credentials-3.3.2.png)
      ![](images/google-api-console-project-credentials-3.3.3.png)
      ![](images/google-api-console-project-credentials-3.3.4.png)
-   * _Test users_: your email address (just to test that everything works fine) and all other email addresses you want to use this add-on.
+   * _Test users_: your email address (just to test that everything works fine) and all other email addresses you want to use this add-on (i.e.: all the Google accounts you want to synchronize with).
      ![](images/google-api-console-project-credentials-3.4.1.png)
      ![](images/google-api-console-project-credentials-3.4.2.png)
      ![](images/google-api-console-project-credentials-3.4.3.png)
