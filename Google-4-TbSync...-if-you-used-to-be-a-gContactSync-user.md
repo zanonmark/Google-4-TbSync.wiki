@@ -3,11 +3,15 @@ _(Thanks to user David Taber for this contribution)_
 # Google-4-TbSync... if you used to be a gContactSync user
 
 gContactSync is gone, so it's time to move on. Google-4-TbSync is quite a bit different, and there are some one-time transition issues in setting it up. The docs are pretty good for that... but there are some things you'll need to get used to.
+
 __But before you do anything, you must backup your data.__
+
 __Do it both from Google and Thunderbird... although the Google side is going to dominate.__
 
 Now of course, gContactSync has been offline for several Thunderbird versions, and the data on both sides of the sync has probably evolved. Guess what: __you can't just sync the updates, you must start a new, fresh addressbook in Thunderbird.__
+
 Don't yell at me, I didn't do it.
+
 So what this means is you have to go through your Thunderbird addressbook and manually apply the changes to the Google contacts. I did this by editing the Google contacts in Excel, but you may have a better approach. One way or the other, __Google is the undisputed master.__
 
 ## So you've spent the hours and days making the updates to Google
