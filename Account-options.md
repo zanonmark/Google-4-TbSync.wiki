@@ -1,6 +1,6 @@
 ## _Include system contact groups_
 
-Check this option if you want Google's system contact groups ("My Contacts", "Family", "Coworkers", "Starred", etc.) to be included in the synchronization.
+Check this option if you want Google's system contact groups (currently: "all", "blocked", "chatBuddies", "coworkers", "family", "friends", "myContacts", "starred") to be included in the synchronization.
 
 Please keep in mind that those contact groups:
 * are deprecated by Google itself, and will therefore be removed in a (near?) future;
