@@ -1,4 +1,4 @@
-### _Include system contact groups_
+## _Include system contact groups_
 
 Check this option if you want Google's system contact groups ("My Contacts", "Family", "Coworkers", "Starred", etc.) to be included in the synchronization.
 
@@ -6,7 +6,7 @@ Please keep in mind that those contact groups:
 * are deprecated by Google itself, and will therefore be removed in a (near?) future;
 * are read-only (no modifications are allowed when doing a Thunderbird-to-Google synchronization).
 
-### _Use fake email addresses_
+## _Use fake email addresses_
 
 By default, an email-less contact in Thunderbird cannot be added to a mailing-list.
 
@@ -14,7 +14,7 @@ In case you want to keep the original structure of your contact groups when doin
 
 The fake email address will be discarded when doing the opposite (Thunderbird-to-Google) synchronization.
 
-### _Read-only mode_
+## _Read-only mode_
 
 This add-on ships with the ability to also do a Thunderbird-to-Google synchronization. However, you'd better stick to the read-only mode instead (i.e.: Google-to-Thunderbird synchronization only), and that's for a couple of reasons:
 * the software is under heavy development and may still have bugs;

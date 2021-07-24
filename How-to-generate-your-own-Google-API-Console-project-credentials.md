@@ -1,10 +1,10 @@
-### Why this is necessary ###
+## Why this is necessary ###
 
 In order to use this Thunderbird add-on, a Google API Console project is needed, and specifically its _Client ID_ and _Client Secret_ properties.
 
 As Google forbids open source projects to include such credentials (because they would be in clear), **every user must create a Google API Console project on his own before using this add-on**.
 
-### Basic steps ###
+## Basic steps ###
 
 (The following steps and screenshots were valid as of May 5th 2021.)
 
