@@ -39,5 +39,6 @@ As Google forbids open source projects to include such credentials (because they
 5. In the _Library_ page, search for the _Google People API_ card and enable the corresponding API.
    ![](images/google-api-console-project-credentials-5.1.png)
    ![](images/google-api-console-project-credentials-5.2.png)
+   Also make sure the _Contacts API_ is _not_ enabled, as it would interfere with _Google People API_.
 
 You're done. **Store those credentials properly!**
