@@ -1,4 +1,5 @@
 About the project
+* [FAQ (Frequently Asked Questions)](https://github.com/zanonmark/Google-4-TbSync/wiki/FAQ-Frequently-Asked-Questions)
 * [Why another Google synchronization add-on](https://github.com/zanonmark/Google-4-TbSync/wiki/Why-another-Google-synchronization-add-on)
 
 Guides
