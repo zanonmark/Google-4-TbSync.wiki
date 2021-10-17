@@ -1,6 +1,6 @@
-1. **What is Google-4-TbSync?**
-   Google-4-TbSync is a software used to synchronize your Google addressbooks with your local Thunderbird installation.
-   Google-4-TbSync does _not_ provide calendar synchronization.
+1. Q. **What is Google-4-TbSync?**
+   A. Google-4-TbSync is a software used to synchronize your Google addressbooks with your local Thunderbird installation.
+   A. Google-4-TbSync does _not_ provide calendar synchronization.
 2. **Is Google-4-TbSync the same as, or a replacement for, TbSync?**
    Google-4-TbSync is an add-on to TbSync, which in its turn is an add-on to Thunderbird. This means you will have to install Thunderbird first, then TbSync, then Google-4-TbSync.
 3. **Do we need another Google synchronization add-on?**
