@@ -4,12 +4,12 @@
    * Google-4-TbSync is a software used to synchronize your Google addressbook(s) with your local Thunderbird installation.
    * Google-4-TbSync does _not_ provide calendar synchronization.
 2. **Is Google-4-TbSync the same as, or a replacement for, TbSync?**
-   * Google-4-TbSync is an add-on to TbSync, which in its turn is an add-on to Thunderbird. This means you will have to install Thunderbird + TbSync + Google-4-TbSync.
+   * Google-4-TbSync is an add-on to TbSync, which in its turn is an add-on to Thunderbird.
+   * As a consequence, you will need to install Thunderbird + TbSync + Google-4-TbSync.
 3. **Do we need another Google synchronization add-on?**
-   * Short answer: yes.
-   * Long answer [here](https://github.com/zanonmark/Google-4-TbSync/wiki/Why-another-Google-synchronization-add-on).
+   * Short answer: yes. Long answer [here](https://github.com/zanonmark/Google-4-TbSync/wiki/Why-another-Google-synchronization-add-on).
 4. **Why do I need to create my own Google API Console project credentials? Can't they be stored into Google-4-TbSync like other applications do?**
-   * You have to create them by yourself because Google-4-TbSync is an open source project; consequently, hardcoding the Google credentials into the code would still leave them in clear, which is forbidden by Google.
+   * Google-4-TbSync is an open source project; consequently, hardcoding the Google credentials into the code would still leave them in clear, which is forbidden by Google. So you have to create them by yourself.
 
 ## Technical issues
 
