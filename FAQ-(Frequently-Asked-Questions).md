@@ -1,3 +1,5 @@
+## About the project
+
 1. **What is Google-4-TbSync?**
    * Google-4-TbSync is a software used to synchronize your Google addressbook(s) with your local Thunderbird installation.
    * Google-4-TbSync does _not_ provide calendar synchronization.
@@ -7,10 +9,15 @@
    * Short answer: yes.
    * Long answer [here](https://github.com/zanonmark/Google-4-TbSync/wiki/Why-another-Google-synchronization-add-on).
 4. **Why do I need to create my own Google API Console project credentials? Can't they be stored into Google-4-TbSync like other applications do?**
-   * You have to create them by yourself because Google-4-TbSync is an open source project, and "_Google forbids open source projects to include such credentials (because they would be in clear)_".
+   * You have to create them by yourself because Google-4-TbSync is an open source project; consequently, hardcoding the Google credentials into the code would still leave them in clear, which is forbidden by Google.
+
+## Technical issues
+
 5. **How can I create my own Google API Console project credentials?**
    * Answer [here](https://github.com/zanonmark/Google-4-TbSync/wiki/How-to-generate-your-own-Google-API-Console-project-credentials).
 6. **Where can I find the meaning for all the options?**
    * Answer [here](https://github.com/zanonmark/Google-4-TbSync/wiki/Account-options).
-7. **I receive a "_403: access_denied_" error. What could it be?**
-   * Most probably you forgot to authorize yourself when creating the Google credentials. In other words, when following [this guide](https://github.com/zanonmark/Google-4-TbSync/wiki/How-to-generate-your-own-Google-API-Console-project-credentials), add yourself at step "3 > Test users".
+7. **I receive a "_401: invalid_client_" error. What could it be?**
+   * Most probably you forgot to create the Google credentials, or you made some mistake in the creation process. Please check back all the steps in [this guide](https://github.com/zanonmark/Google-4-TbSync/wiki/How-to-generate-your-own-Google-API-Console-project-credentials).
+8. **I receive a "_403: access_denied_" error. What could it be?**
+   * Most probably you (as a Google developer) forgot to authorize yourself (as a Google user) when creating the Google credentials. In other words, when following [this guide](https://github.com/zanonmark/Google-4-TbSync/wiki/How-to-generate-your-own-Google-API-Console-project-credentials), add yourself at step "3 > Test users".
