@@ -24,4 +24,4 @@ You'd better do the full contact management on Google (via [contacts.google.com]
 
 ## _Verbose logging_
 
-You can enable this option to have a full "debug mode". This will slow the execution, but you will be able to better determine where a problems lie.
+You can enable this option to have a full "debug mode". This will slow the execution, but you will be able to better determine where problems lie.
