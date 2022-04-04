@@ -21,3 +21,7 @@ This add-on ships with the ability to also do a Thunderbird-to-Google synchroniz
 * **the Google address book structure is far richer than the one in Thunderbird** (which, for example, only has room for 2 email addresses), and **using a bi-directional synchronization may lead to some data being lost or scrambled**.
 
 You'd better do the full contact management on Google (via [contacts.google.com](https://contacts.google.com), or via your smartphone) and then run a Google-to-Thunderbird read-only synchronization to update your local Thunderbird address book.
+
+## _Verbose logging_
+
+You can enable this option to have a full "debug mode". This will slow the execution, but you will be able to better determine where a problems lie.
