@@ -9,7 +9,7 @@
 3. **Do we need another Google synchronization add-on?**
    * Short answer: yes. Long answer [here](https://github.com/zanonmark/Google-4-TbSync/wiki/Why-another-Google-synchronization-add-on).
 4. **Why do I need to create my own Google Cloud Console project credentials? Can't they be stored into Google-4-TbSync like other applications or add-ons do?**
-   * Google-4-TbSync is an open source project; consequently, hardcoding the Google credentials into the code would still leave them in clear, [which is forbidden by Google](https://developers.google.com/terms#b_confidential_matters). Unfortunately, you will have to create them by yourself.
+   * Google-4-TbSync is an open source project; consequently, hardcoding the Google credentials into the code would still leave them in clear, [which apparently is forbidden by Google](https://developers.google.com/terms#b_confidential_matters). Unfortunately, you will have to create them by yourself.
 
 ## Technical issues
 

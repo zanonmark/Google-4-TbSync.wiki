@@ -2,13 +2,13 @@
 
 In order to use this Thunderbird add-on, a Google Cloud Console project is needed, and specifically its _Client ID_ and _Client Secret_ properties.
 
-As [Google forbids open source projects to include such credentials (because they would be in clear)](https://developers.google.com/terms#b_confidential_matters), **every user must create a Google Cloud Console project on his own before using this add-on**.
+As [Google apparently forbids open source projects to include such credentials (because they would be in clear)](https://developers.google.com/terms#b_confidential_matters), **every user must create a Google Cloud Console project on his own before using this add-on**.
 
 ## Basic steps ###
 
 (The following steps and screenshots were valid as of October 24th 2022.)
 
-1. Login to [Google Cloud Console](https://console.developers.google.com).
+1. Login to [Google Cloud Console](https://console.cloud.google.com).
 2. In the _Enabled APIs & services_ page, create a new project with:
      ![](images/google-cloud-console-project-credentials-2.0.png)
    * _Project name_: whatever you want, e.g.: "YOURNAME-Google-4-TbSync".
