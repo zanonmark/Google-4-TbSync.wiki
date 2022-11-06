@@ -22,4 +22,4 @@
 8. **I receive a "_403: access_denied_" error. What could it be?**
    * Most probably you (as a Google developer) forgot to authorize yourself (as a Google user) when creating the Google credentials. In other words, when following [this guide](https://github.com/zanonmark/Google-4-TbSync/wiki/How-to-generate-your-own-Google-Cloud-Console-project-credentials), add yourself at step "4 > Test users".
 9. **Google-4-TbSync 0.4.x has become much slower.**
-   * This is a known issue, and investigation is ongoing about the possible reasons. The issue can be mitigated by turning off the _Include system contact groups_ and _Verbose logging_ options, and above all by upgrading to the 0.5.x version whose engine was partly rewritten and appears to be much faster, especially when upgrading an addressbook.
+   * This is a known issue, and investigation is ongoing about the possible reasons. The issue can be mitigated by turning off the _Include system contact groups_ and _Verbose logging_ options, and above all by upgrading to the 0.5.x version whose engine was partly rewritten and appears to be much faster, especially when updating an addressbook.
