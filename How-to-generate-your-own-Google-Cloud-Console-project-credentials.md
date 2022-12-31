@@ -26,9 +26,11 @@ As [Google apparently forbids open source projects to include such credentials (
    * _Developer contact information_: your email address;
      ![](images/google-cloud-console-project-credentials-4.4.png)
    * scopes: "https://www.googleapis.com/auth/userinfo.profile", "https://www.googleapis.com/auth/userinfo.email" (which will be displayed in _Your non-sensitive scopes_) and "https://www.googleapis.com/auth/contacts" (which will be displayed in _Your sensitive scopes_); just for the sake of simplicity, these are the same lines you can simply copy & paste:
-         https://www.googleapis.com/auth/userinfo.profile
-         https://www.googleapis.com/auth/userinfo.email
-         https://www.googleapis.com/auth/contacts
+     ```
+     https://www.googleapis.com/auth/userinfo.profile
+     https://www.googleapis.com/auth/userinfo.email
+     https://www.googleapis.com/auth/contacts
+     ```
      ![](images/google-cloud-console-project-credentials-4.5.1.png)
      ![](images/google-cloud-console-project-credentials-4.5.2.png)
      ![](images/google-cloud-console-project-credentials-4.5.3.png)
